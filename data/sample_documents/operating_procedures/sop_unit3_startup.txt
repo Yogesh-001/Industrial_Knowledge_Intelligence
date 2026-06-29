@@ -1,0 +1,152 @@
+STANDARD OPERATING PROCEDURE
+=============================
+Document No: SOP-OP-015
+Revision: 03
+Effective Date: 01-Jan-2024
+Page: 1 of 1
+
+TITLE: Startup Procedure for Crude Distillation Unit (Unit-3)
+
+1. PURPOSE
+This procedure establishes the safe and systematic method for starting up the Crude Distillation Unit (CDU) from cold shutdown condition to normal operating parameters.
+
+2. SCOPE
+Applies to Unit-3 Crude Distillation Column (T-301), associated heat exchangers (HX-301 series), pumps (PV-101, PV-102, PV-103), and fired heater (H-301).
+
+3. RESPONSIBILITIES
+- Shift Superintendent: Overall authorization for startup
+- Panel Operator: DCS monitoring and control adjustments
+- Field Operator: Local equipment checks and valve operations
+- Maintenance: Equipment clearance and safety device verification
+
+4. PREREQUISITES
+Before commencing startup, ensure ALL of the following:
+□ All maintenance permits returned and closed
+□ All blinds removed per blind list (BL-U3-2024)
+□ Equipment integrity checks completed (leak test reports available)
+□ Safety instrumented systems (SIS) tested and armed:
+  - High level trip on T-301 (LAHH-301) — TESTED
+  - High temperature trip on H-301 (TAHH-301) — TESTED  
+  - Low flow trip on PV-101 (FALL-101) — TESTED
+□ Fire and gas detection system operational
+□ Cooling water system operational (confirmed with Utility Area)
+□ Instrument air available at 6.5 bar minimum
+□ Steam available at required headers (LP: 3.5 bar, MP: 10.5 bar)
+□ Flare system operational (flare pilot confirmed lit)
+□ Emergency response team briefed
+
+5. STARTUP SEQUENCE
+
+PHASE 1 — COLD CIRCULATION (Duration: ~4 hours)
+5.1 Open crude oil suction valve to T-301 feed pump PV-101
+5.2 Start PV-101 on minimum recirculation
+5.3 Establish cold crude circulation through HX-301A, HX-301B at reduced flow (60 m³/hr)
+5.4 Verify all temperature, pressure, and flow instruments reading correctly
+5.5 Check for leaks at all flanged connections — report any findings to Shift Superintendent
+5.6 Gradually increase flow to design rate (120 m³/hr) over 2 hours
+5.7 Verify pump PV-101 vibration and bearing temperatures are within limits
+5.8 Commission overhead condenser cooling water flow
+
+PHASE 2 — HEATER LIGHT-UP (Duration: ~2 hours)
+5.9 Complete fired heater H-301 pre-startup checklist (Form: FSC-H301)
+5.10 Perform combustible gas test in heater firebox — must read 0% LEL
+5.11 Purge heater firebox with steam for minimum 15 minutes
+5.12 Repeat gas test — confirm 0% LEL
+5.13 Light pilot burners (as per heater manufacturer procedure HMP-301)
+5.14 Light main burners one at a time, maintaining stable combustion
+5.15 Increase heater outlet temperature at maximum rate of 30°C per hour
+5.16 Monitor tube metal temperatures — do not exceed 380°C during startup
+
+PHASE 3 — COLUMN HEATING (Duration: ~8-12 hours)
+5.17 Monitor T-301 bottom temperature — increase gradually
+5.18 When bottom temperature reaches 180°C, introduce stripping steam to T-301
+5.19 Begin opening overhead vapor line to condenser
+5.20 Establish reflux when overhead temperature stabilizes above 120°C
+5.21 Start reflux pump PV-103, set reflux ratio to 3:1 initially
+5.22 Continue increasing H-301 outlet temperature toward design (365°C)
+5.23 Monitor product quality at side draws every 30 minutes using field lab
+
+PHASE 4 — PRODUCT SPECIFICATION (Duration: ~4-6 hours)
+5.24 When overhead product meets naphtha specification (IBP > 35°C, EP < 165°C), divert to storage
+5.25 When kerosene side draw meets specification (Flash Point > 38°C), divert to storage
+5.26 When diesel side draw meets specification (Flash Point > 55°C, Pour Point < 6°C), divert to storage
+5.27 Adjust reflux ratio and side draw rates to optimize product quality
+5.28 Confirm all safety system readings are within normal operating limits
+5.29 Document startup completion in shift log
+
+6. SAFETY PRECAUTIONS
+- Maintain continuous radio communication between panel and field operators
+- Minimum 2 operators present in field during heater light-up
+- Fire extinguishers and fire water hose positioned near H-301 during light-up
+- Any H2S or LEL alarm: STOP startup, evacuate area, notify Shift Superintendent
+- Maximum heating rate for T-301: 25°C per hour to prevent thermal shock
+- Do not bypass any safety interlock without written authorization (Form: IB-001)
+
+7. EMERGENCY SHUTDOWN TRIGGERS
+If any of the following occur, initiate Emergency Shutdown per SOP-EM-012:
+- Fire or confirmed gas leak in Unit-3 area
+- Loss of instrument air below 5.0 bar
+- Loss of cooling water to overhead condenser
+- SIS trip activation
+- Seismic event or severe weather alert
+
+8. REFERENCES
+- P&ID: Unit-3-PID-001 through Unit-3-PID-008
+- Equipment datasheet: EDS-T301, EDS-H301, EDS-PV101
+- HAZOP Study: HAZOP-U3-2022-Rev2
+- OISD Standard 105: Work Permit System
+- OISD Standard 118: Fire Protection Facilities
+
+Prepared By: S.K. Reddy (Operations Head)
+Reviewed By: R.S. Mehta (Maintenance Manager)
+Approved By: D.P. Kulkarni (Plant Manager)
+
+
+---
+
+
+STANDARD OPERATING PROCEDURE
+=============================
+Document No: SOP-EM-012
+Revision: 05
+Effective Date: 01-Jan-2024
+
+TITLE: Emergency Shutdown Procedure — General
+
+1. PURPOSE
+This procedure defines the actions to be taken for emergency shutdown of process units to ensure safety of personnel, environment, and equipment.
+
+2. SCOPE
+Applicable to all process units (Unit-1 through Unit-6), Utility Area, and Offsite facilities.
+
+3. EMERGENCY SHUTDOWN TRIGGERS
+An emergency shutdown SHALL be initiated when any of the following conditions occur:
+a) Confirmed fire in process area
+b) Confirmed gas leak with LEL reading > 20% at source
+c) Loss of critical utilities (instrument air, cooling water, steam) beyond 10 minutes
+d) SIS (Safety Instrumented System) trip activation
+e) Confirmed toxic gas release (H2S > 10 ppm at occupied area)
+f) Structural failure or major equipment failure
+g) Natural disaster (earthquake, cyclone warning)
+h) Direction from Plant Manager or Emergency Controller
+
+4. IMMEDIATE ACTIONS (First 5 Minutes)
+4.1 ALERT: Sound emergency siren (continuous tone)
+4.2 COMMUNICATE: Announce on PA system: "Emergency in [UNIT/AREA]. All non-essential personnel evacuate to assembly point."
+4.3 ISOLATE: Close emergency isolation valves (EIVs) for affected unit
+4.4 DEPRESSURIZE: Open depressuring valves to flare (where applicable)
+4.5 EXTINGUISH: Trip fired heaters in affected area and adjacent units if risk of escalation
+4.6 NOTIFY: Contact Fire & Safety team (Internal: Ext 5555), Control Room Supervisor
+
+5. UNIT-SPECIFIC SHUTDOWN SEQUENCES
+[Refer to unit-specific emergency procedures: SOP-EM-012A through SOP-EM-012F]
+
+6. POST-EMERGENCY ACTIONS
+6.1 Do NOT re-enter affected area until declared safe by Fire & Safety Officer
+6.2 Conduct headcount at assembly points within 15 minutes
+6.3 Preserve evidence for incident investigation
+6.4 Notify statutory authorities within 24 hours as per Factories Act requirements
+6.5 Initiate incident investigation per SOP-INV-001
+
+Prepared By: Fire & Safety Department
+Approved By: D.P. Kulkarni (Plant Manager)

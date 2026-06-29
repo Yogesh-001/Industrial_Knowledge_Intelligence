@@ -1,0 +1,149 @@
+STATUTORY INSPECTION REPORT — BOILER
+========================================
+Report Reference: BIR-2024-003
+Inspection Type: Annual Statutory Inspection (Under Indian Boiler Regulations, 1950)
+Date of Inspection: 20-Feb-2024
+
+EQUIPMENT DETAILS:
+Equipment Tag: BLR-401
+Equipment Description: Water Tube Boiler (Package Type)
+Location: Boiler House, Utility Area
+Manufacturer: Thermax Ltd, Pune
+Model: Shellmax 3000
+Serial Number: TM-2016-55120
+Year of Manufacture: 2016
+Registration Number: MH/B/2016/44821
+Design Pressure: 17.5 kg/cm²
+Working Pressure: 14.0 kg/cm²
+Design Temperature: 210°C
+Fuel: Natural Gas (PNG)
+Steam Generation Capacity: 3000 kg/hr
+Last Inspection Date: 22-Feb-2023 (Report: BIR-2023-002)
+
+INSPECTION SCOPE:
+1. External visual inspection of pressure parts
+2. Internal inspection (during planned shutdown)
+3. Safety valve testing
+4. Non-destructive examination (NDE)
+5. Water quality assessment
+6. Documentation review
+
+FINDINGS:
+
+1. EXTERNAL INSPECTION:
+   Status: SATISFACTORY
+   - Boiler shell and drum external surfaces in good condition
+   - Insulation intact, no hot spots detected by thermal imaging
+   - All external piping, valves, and fittings free from visible defects
+   - Boiler nameplate legible and correct
+   - Pressure gauge (PG-401) calibration certificate valid until Aug-2024
+
+2. INTERNAL INSPECTION:
+   Status: SATISFACTORY WITH OBSERVATIONS
+   - Steam drum internals (baffles, separators) in good condition
+   - Water tubes examined — no visible bulging, cracking or distortion
+   - Tube sheets examined — minor scaling on waterside (2-3mm thickness)
+   - OBSERVATION: Mud drum showed sludge accumulation of approximately 15mm depth
+   - RECOMMENDATION: Increase blowdown frequency from twice daily to three times daily
+   - RECOMMENDATION: Review chemical dosing program with water treatment vendor
+
+3. SAFETY VALVE TESTING:
+   Status: PASSED
+   - Safety Valve SV-401A: Set pressure 15.75 kg/cm² — Lifted at 15.8 kg/cm² — ACCEPTABLE
+   - Safety Valve SV-401B: Set pressure 16.0 kg/cm² — Lifted at 16.1 kg/cm² — ACCEPTABLE
+   - Both safety valves reseated properly after lift test
+   - Certificates updated, next calibration due Feb-2025
+
+4. NON-DESTRUCTIVE EXAMINATION:
+   Status: SATISFACTORY
+   - Ultrasonic thickness testing performed on steam drum (12 locations):
+     Minimum measured: 14.2mm | Original: 16mm | Retirement: 10mm
+     Corrosion rate: 0.23mm/year (within acceptable limits)
+   - UT on selected water tubes (20 nos.): No tubes below minimum thickness
+   - Magnetic particle inspection on drum nozzle welds: No indications detected
+
+5. WATER QUALITY:
+   Status: NEEDS IMPROVEMENT
+   - Feed water TDS: 180 ppm (Limit: 150 ppm) — EXCEEDS LIMIT
+   - Boiler water pH: 10.8 (Range: 10.5-11.5) — ACCEPTABLE
+   - Boiler water TDS: 2,800 ppm (Limit: 3,500 ppm) — ACCEPTABLE
+   - Hardness: 12 ppm (Limit: 15 ppm) — ACCEPTABLE
+   - RECOMMENDATION: Service the RO plant to reduce feed water TDS below 150 ppm
+
+6. DOCUMENTATION:
+   Status: SATISFACTORY
+   - Boiler registration certificate valid
+   - Operator competency certificates verified (3 operators)
+   - Log book maintained, entries regular
+   - Previous inspection observations closed out
+
+OVERALL ASSESSMENT: FIT FOR CONTINUED SERVICE
+Next Inspection Due: February 2025 (or earlier if conditions warrant)
+
+Inspected By: V.K. Sharma, Boiler Inspector (License No: MH-BI-1156)
+Witnessed By: R.S. Mehta (Maintenance Manager), Plant Operations Team
+
+
+---
+
+
+INSPECTION REPORT — PRESSURE VESSEL
+========================================
+Report Reference: PVI-2024-007
+Inspection Type: Internal Inspection (5-Yearly)
+Date of Inspection: 12-Mar-2024
+
+EQUIPMENT DETAILS:
+Equipment Tag: V-502
+Equipment Description: Hydrogen Separator Vessel
+Location: Unit-5, Naphtha Hydrotreater
+Manufacturer: L&T Heavy Engineering, Hazira
+Model: Custom (As per ASME Sec VIII Div 1)
+Serial Number: LT-2014-HE-8891
+Year of Manufacture: 2014
+Design Pressure: 85 kg/cm²
+Working Pressure: 68 kg/cm²
+Design Temperature: 450°C
+Material of Construction: SA-387 Grade 22 Class 2 (2.25Cr-1Mo)
+Corrosion Allowance: 3.0mm
+Last Internal Inspection: 15-Mar-2019 (Report: PVI-2019-012)
+
+FINDINGS:
+
+1. INTERNAL VISUAL INSPECTION:
+   - Shell internal surface: Light surface oxidation, no active corrosion
+   - Head internal surface: Satisfactory condition
+   - Nozzle internals: All clear, no blockage or erosion
+   - Internal attachment welds: No visible cracking
+   - OBSERVATION: Hydrogen blistering detected on lower shell course — 3 blisters, max diameter 25mm, max height 2mm
+   - ASSESSMENT: Blistering is cosmetic at this stage; monitor at next inspection
+   
+2. THICKNESS MEASUREMENT (Ultrasonic):
+   | Location | Original (mm) | Previous (mm) | Current (mm) | Min Required (mm) |
+   |----------|---------------|---------------|--------------|-------------------|
+   | Shell Top | 42.0 | 41.2 | 40.8 | 36.0 |
+   | Shell Mid | 42.0 | 41.0 | 40.5 | 36.0 |
+   | Shell Bottom | 42.0 | 40.8 | 40.1 | 36.0 |
+   | Head (Top) | 38.0 | 37.5 | 37.1 | 32.0 |
+   | Head (Bottom) | 38.0 | 37.3 | 36.9 | 32.0 |
+   
+   Average corrosion rate: 0.14mm/year
+   Estimated remaining life: 29 years (based on current corrosion rate)
+
+3. NON-DESTRUCTIVE EXAMINATION:
+   - TOFD (Time of Flight Diffraction) on longitudinal welds: No reportable indications
+   - Phased Array UT on circumferential welds: No reportable indications  
+   - Hardness testing (per API 945): All readings within acceptable range (max 248 HV10)
+   - PMI (Positive Material Identification): Confirmed SA-387 Gr 22 material
+
+4. SAFETY RELIEF VALVE:
+   - SV-502A: Set 93.5 kg/cm² — Lifted at 93.8 kg/cm² — ACCEPTABLE
+   - SV-502B: Set 93.5 kg/cm² — Lifted at 94.0 kg/cm² — ACCEPTABLE
+
+OVERALL ASSESSMENT: FIT FOR CONTINUED SERVICE
+Next Internal Inspection: March 2029
+Next External Inspection: March 2027
+
+Inspected By: LRIS India Pvt Ltd (Third Party Inspection Agency)
+Inspection Engineer: Dr. A.K. Banerjee (API-510, API-570 certified)
+Plant Representative: K.L. Nair (Inspection Coordinator)

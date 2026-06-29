@@ -1,0 +1,82 @@
+{
+  "regulation_id": "FACTORY_ACT_1948",
+  "title": "The Factories Act, 1948",
+  "jurisdiction": "India — Central",
+  "applicable_to": "All manufacturing facilities with 10+ workers (with power) or 20+ workers (without power)",
+  "last_amended": "2016",
+  "transitioning_to": "OSH Code 2020",
+  "key_provisions": [
+    {
+      "section": "Section 7A",
+      "title": "General Duties of Occupier",
+      "requirement": "Every occupier shall ensure the health, safety and welfare of all workers while they are at work in the factory",
+      "compliance_check": "Documented safety policy, risk assessments, safety committee minutes",
+      "frequency": "Continuous",
+      "severity": "CRITICAL"
+    },
+    {
+      "section": "Section 21",
+      "title": "Fencing of Machinery",
+      "requirement": "In every factory, every moving part of a prime mover, flywheel, or rotating shaft shall be securely fenced",
+      "compliance_check": "Physical inspection of all rotating equipment guards, documented guard inspection register",
+      "frequency": "Monthly",
+      "severity": "HIGH"
+    },
+    {
+      "section": "Section 28",
+      "title": "Written Instructions for Dangerous Operations",
+      "requirement": "Where any manufacturing process exposes persons to risk of bodily injury, poisoning or disease, written SOPs must be provided",
+      "compliance_check": "Availability of written SOPs for all hazardous operations, worker training records",
+      "frequency": "Annual review",
+      "severity": "CRITICAL"
+    },
+    {
+      "section": "Section 36",
+      "title": "Precautions Against Dangerous Fumes",
+      "requirement": "No person shall enter any confined space until it has been tested for dangerous fumes and certified safe",
+      "compliance_check": "Confined space entry permits, gas test records, rescue equipment availability",
+      "frequency": "Per entry",
+      "severity": "CRITICAL"
+    },
+    {
+      "section": "Section 36A",
+      "title": "Permissible Exposure Limits",
+      "requirement": "Exposure to chemical substances shall not exceed the limits specified in Schedule II",
+      "compliance_check": "Workplace air monitoring records, exposure assessment reports",
+      "frequency": "Quarterly",
+      "severity": "HIGH"
+    },
+    {
+      "section": "Section 38",
+      "title": "Safety Officers",
+      "requirement": "Every factory with 1000+ workers or hazardous processes must employ safety officers",
+      "compliance_check": "Safety officer appointment letters, qualification certificates",
+      "frequency": "Continuous",
+      "severity": "HIGH"
+    },
+    {
+      "section": "Section 40B",
+      "title": "Safety Committee",
+      "requirement": "Factory with 250+ workers must constitute a Safety Committee with equal representation",
+      "compliance_check": "Safety committee constitution, meeting minutes (minimum quarterly)",
+      "frequency": "Quarterly meetings",
+      "severity": "MEDIUM"
+    },
+    {
+      "section": "Section 41B",
+      "title": "Emergency Standards",
+      "requirement": "Occupier must draw up emergency plan for handling chemical accidents",
+      "compliance_check": "On-site emergency plan, mock drill records, communication to workers",
+      "frequency": "Annual mock drill, plan review every 2 years",
+      "severity": "CRITICAL"
+    },
+    {
+      "section": "Section 41C",
+      "title": "Safety Audit",
+      "requirement": "Hazardous process factories must conduct safety audit by external agency",
+      "compliance_check": "Safety audit reports, corrective action tracking",
+      "frequency": "Annual",
+      "severity": "HIGH"
+    }
+  ]
+}

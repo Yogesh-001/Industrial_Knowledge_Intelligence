@@ -1,0 +1,117 @@
+EQUIPMENT MAINTENANCE MANUAL — EXCERPT
+=======================================
+Equipment: Centrifugal Pump Series DB
+Manufacturer: Kirloskar Brothers Limited
+Applicable Models: DB 50/26, DB 65/26, DB 80/26, DB 100/26
+
+Section 7: PREVENTIVE MAINTENANCE SCHEDULE
+
+7.1 DAILY CHECKS (by Operator):
+- Check bearing temperature (should not exceed 80°C)
+- Check vibration level (should not exceed 4.5 mm/s for normal, 7.1 mm/s alarm, 11.2 mm/s trip)
+- Check mechanical seal for leakage
+- Verify suction and discharge pressures are within design range
+- Check lubrication oil level in bearing housing
+- Listen for unusual noise (cavitation, rubbing)
+
+7.2 MONTHLY MAINTENANCE:
+- Grease bearings (use lithium-based grease, NLGI Grade 2)
+- Check coupling alignment using dial indicators (tolerance: 0.05mm)
+- Inspect foundation bolts for tightness
+- Check shaft runout (limit: 0.05mm TIR)
+- Verify pump performance against design curve
+
+7.3 QUARTERLY MAINTENANCE:
+- Complete vibration analysis (velocity, acceleration, displacement spectra)
+- Oil sample analysis (viscosity, TAN, water, particle count)
+- Inspect coupling element for wear or cracking
+- Calibrate local pressure gauges
+- Test minimum flow protection valve
+
+7.4 ANNUAL MAINTENANCE (Major Overhaul):
+- Replace bearings (both drive-end and non-drive-end)
+- Replace mechanical seal
+- Inspect impeller for erosion/corrosion (replace if thickness loss > 15%)
+- Inspect wear rings (replace if clearance > 2x design)
+- NDT on shaft (MPI on keyway and thread areas)
+- Hydrostatic test of casing at 1.5x design pressure
+- Performance test to verify pump curves
+
+Section 8: TROUBLESHOOTING GUIDE
+
+| Symptom | Possible Cause | Corrective Action |
+|---------|---------------|-------------------|
+| High vibration | Misalignment | Perform laser alignment |
+| High vibration | Bearing wear | Replace bearings |
+| High vibration | Impeller imbalance | Balance or replace impeller |
+| High vibration | Cavitation | Check NPSH available, open suction valve |
+| Low flow | Impeller wear | Inspect and replace impeller |
+| Low flow | Suction blockage | Clean suction strainer |
+| Low flow | Air entrainment | Check suction piping for leaks |
+| High bearing temp | Insufficient lubrication | Add/replace grease or oil |
+| High bearing temp | Misalignment | Perform alignment |
+| High bearing temp | Bearing damage | Replace bearings |
+| Seal leakage | Seal face wear | Replace mechanical seal |
+| Seal leakage | Shaft runout | Check and correct shaft |
+| Noisy operation | Cavitation | Increase NPSH, reduce flow |
+| Noisy operation | Bearing damage | Replace bearings |
+
+Section 9: RECOMMENDED SPARE PARTS
+
+For Model DB 80/26 (as installed in plant as PV-101, PV-102):
+- Bearings: Drive-end SKF 6310-2RS, Non-drive-end SKF 6208-2RS
+- Mechanical Seal: John Crane Type 1648 (38mm shaft)
+- Coupling Element: Rexnord Omega E20
+- Impeller: Part No. KBL-IMP-8026-SS316
+- Wear Rings: Part No. KBL-WR-8026
+- Shaft Sleeve: Part No. KBL-SS-8026
+
+Section 10: LUBRICATION SPECIFICATIONS
+- Bearing Grease: Mobilgrease XHP 222 (or equivalent NLGI Grade 2 lithium complex)
+- Re-greasing interval: Monthly (or every 750 operating hours)
+- Grease quantity per bearing: 25-30 grams
+- Oil lubrication (if applicable): Shell Tellus S2 M 46 or equivalent ISO VG 46
+
+
+---
+
+
+EQUIPMENT TECHNICAL DATASHEET
+===============================
+Tag Number: HX-205
+Service: Reactor Effluent / Feed Preheat
+Type: Shell & Tube (Fixed Tube Sheet)
+TEMA Type: BEM
+Location: Unit-5, Naphtha Hydrotreater
+
+DESIGN DATA:
+                          Shell Side        Tube Side
+Fluid                    Reactor Effluent   Feed Naphtha
+Design Pressure          90 kg/cm²          95 kg/cm²
+Design Temperature       450°C              350°C
+Operating Pressure       68 kg/cm²          72 kg/cm²
+Operating Temperature    340°C (in)         210°C (in)
+                         220°C (out)        310°C (out)
+Material                 SA-387 Gr 22       SA-213 T22
+Corrosion Allowance      3.0mm              1.5mm
+No. of Tubes             456
+Tube OD x Thickness      25.4mm x 2.77mm
+Tube Length              6000mm
+Shell ID                 600mm
+No. of Passes            Shell: 1           Tube: 2
+Heat Duty                8.5 MW
+
+INSPECTION HISTORY:
+| Date | Type | Findings |
+|------|------|----------|
+| Aug 2017 | Commissioning | No issues |
+| Mar 2019 | Internal | Minor scaling on tube side |
+| Mar 2021 | UT Survey | Shell min 9.8mm (retirement 6.35mm) |
+| Mar 2023 | UT Survey | Shell min 8.8mm — corrosion rate 0.5mm/yr |
+| Mar 2024 | Emergency | Flange gasket failure, shell min 8.2mm |
+
+CRITICAL NOTES:
+- High corrosion rate on shell side due to H2S + high temperature service
+- Next UT survey: September 2024 (accelerated from 2025 due to corrosion trend)
+- Gasket replacement recommended every 5 years for all flanged connections
+- Thermal shock limit: Maximum cooldown rate 30°C per hour

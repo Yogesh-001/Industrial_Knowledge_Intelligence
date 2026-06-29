@@ -1,0 +1,199 @@
+{
+  "evaluation_metadata": {
+    "version": "1.0",
+    "created": "2026-06-25",
+    "description": "Ground truth benchmark for evaluating Industrial Knowledge Intelligence platform",
+    "document_corpus": [
+      "work_orders_2024.txt",
+      "incident_reports_2024.txt",
+      "inspection_reports_2024.txt",
+      "sop_unit3_startup.txt",
+      "pump_manual_db80.txt"
+    ]
+  },
+
+  "entity_extraction_ground_truth": {
+    "description": "Expected entities per document for precision/recall evaluation",
+    "documents": {
+      "work_orders_2024.txt": {
+        "Equipment": ["PV-101", "HX-205", "C-301A", "PV-102"],
+        "Component": ["SKF 6310-2RS", "SKF 6208-2RS", "Rexnord Omega E20", "John Crane Type 1648"],
+        "FailureMode": ["Abnormal vibration", "Bearing wear", "Misalignment", "Gasket failure", "Bolt relaxation", "Flange corrosion"],
+        "MaintenanceAction": ["MWO-2024-0147", "MWO-2024-0203", "MWO-2024-0089", "MWO-2023-0891"],
+        "Personnel": ["Rajesh Kumar", "Suresh Patel", "Anil Sharma", "Vikram Singh", "Mohammad Faiz", "Deepak Rao", "Priya Deshmukh"],
+        "Location": ["Unit-3", "Crude Distillation Area", "Unit-5", "Naphtha Hydrotreater", "Utility Area", "Compressor House"],
+        "Regulation": ["ISO 10816", "ASME PCC-1", "ASME B16.20", "ASME B16.5"],
+        "ProcessParameter": ["12.4 mm/s", "85°C", "7.1 mm/s", "285°C", "120°C", "7.5 bar", "142°C"],
+        "Material": ["Mobilgrease XHP 222", "Castrol Aircol PD 68", "SS316", "SA-387 Gr 22"],
+        "Procedure": ["SOP-EM-012"]
+      },
+      "incident_reports_2024.txt": {
+        "Equipment": ["HX-205", "R-501", "V-502", "P-501", "H-501", "CW-201B", "PV-590"],
+        "Incident": ["INC-2024-011", "INC-2023-042"],
+        "Personnel": ["A. Verma", "S. Gupta", "K.L. Nair", "Anil Sharma", "Rajesh Kumar", "R.S. Mehta", "Dr. P. Raghavan", "D.P. Kulkarni"],
+        "Location": ["Unit-5", "Naphtha Hydrotreater"],
+        "FailureMode": ["Spurious trip", "Thermocouple deterioration", "Thermal shock", "Hydrogen blistering", "Chemical burn"],
+        "ProcessParameter": ["340°C", "68 bar", "395°C", "195°C", "30°C/hour"],
+        "Procedure": ["SOP-EM-012"]
+      },
+      "inspection_reports_2024.txt": {
+        "Equipment": ["BLR-401", "V-502", "SV-401A", "SV-401B", "SV-502A", "SV-502B", "PG-401"],
+        "Location": ["Boiler House", "Utility Area", "Unit-5", "Naphtha Hydrotreater"],
+        "Regulation": ["Indian Boiler Regulations, 1950", "ASME Sec VIII Div 1", "API 945", "API-510", "API-570"],
+        "Personnel": ["V.K. Sharma", "R.S. Mehta", "K.L. Nair", "Dr. A.K. Banerjee"],
+        "Material": ["SA-387 Grade 22 Class 2"],
+        "Inspection": ["Ultrasonic thickness testing", "Magnetic particle inspection", "TOFD", "Phased Array UT", "Hardness testing", "PMI"],
+        "ProcessParameter": ["14.0 kg/cm²", "17.5 kg/cm²", "210°C", "68 kg/cm²", "85 kg/cm²", "450°C"]
+      },
+      "sop_unit3_startup.txt": {
+        "Equipment": ["PV-101", "PV-102", "PV-103", "T-301", "H-301", "HX-301A", "HX-301B"],
+        "Procedure": ["SOP-OP-015", "SOP-EM-012", "SOP-INV-001"],
+        "Location": ["Unit-3"],
+        "Regulation": ["OISD Standard 105", "OISD Standard 118"],
+        "Personnel": ["S.K. Reddy", "R.S. Mehta", "D.P. Kulkarni"],
+        "ProcessParameter": ["120 m³/hr", "365°C", "25°C per hour", "6.5 bar", "3.5 bar", "10.5 bar"]
+      }
+    }
+  },
+
+  "rag_query_benchmark": {
+    "description": "Domain-expert benchmark questions with expected answers and required source citations",
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "What failures has Pump PV-101 experienced and what corrective actions were taken?",
+        "category": "maintenance",
+        "expected_answer_keywords": ["vibration", "12.4 mm/s", "bearing wear", "misalignment", "0.15mm", "SKF 6310-2RS", "laser shaft alignment", "mechanical seal"],
+        "expected_sources": ["work_orders_2024.txt"],
+        "difficulty": "easy"
+      },
+      {
+        "id": "Q2",
+        "question": "What caused the emergency trip on Unit-5 and what was the root cause?",
+        "category": "safety",
+        "expected_answer_keywords": ["TAHH-502", "TT-502A", "thermocouple", "false reading", "2-out-of-3 voting", "calibration", "SIL-2"],
+        "expected_sources": ["incident_reports_2024.txt"],
+        "difficulty": "medium"
+      },
+      {
+        "id": "Q3",
+        "question": "What is the current condition of pressure vessel V-502 and its remaining life?",
+        "category": "inspection",
+        "expected_answer_keywords": ["hydrogen blistering", "3 blisters", "25mm diameter", "corrosion rate 0.14mm/year", "29 years remaining life", "SA-387 Grade 22"],
+        "expected_sources": ["inspection_reports_2024.txt"],
+        "difficulty": "medium"
+      },
+      {
+        "id": "Q4",
+        "question": "What are the safety precautions and emergency shutdown triggers for CDU startup?",
+        "category": "operations",
+        "expected_answer_keywords": ["radio communication", "H2S", "LEL alarm", "25°C per hour", "thermal shock", "instrument air", "cooling water", "SIS trip"],
+        "expected_sources": ["sop_unit3_startup.txt"],
+        "difficulty": "easy"
+      },
+      {
+        "id": "Q5",
+        "question": "Which equipment needs gasket replacement and why?",
+        "category": "maintenance",
+        "expected_answer_keywords": ["HX-205", "spiral wound gasket", "exceeded 5 years", "bolt relaxation", "thermal shock", "gasket replacement program"],
+        "expected_sources": ["work_orders_2024.txt"],
+        "difficulty": "medium"
+      },
+      {
+        "id": "Q6",
+        "question": "What are the inspection findings for Boiler BLR-401 and what improvements are needed?",
+        "category": "inspection",
+        "expected_answer_keywords": ["sludge accumulation", "15mm", "blowdown frequency", "feed water TDS", "180 ppm", "exceeds limit", "RO plant"],
+        "expected_sources": ["inspection_reports_2024.txt"],
+        "difficulty": "medium"
+      },
+      {
+        "id": "Q7",
+        "question": "What connection exists between incident INC-2024-011 and work order MWO-2024-0203?",
+        "category": "cross_document",
+        "expected_answer_keywords": ["thermal shock", "22-Feb-2024", "HX-205", "gasket damage", "rapid temperature drop", "285°C to 120°C", "leak on 07-Mar-2024"],
+        "expected_sources": ["incident_reports_2024.txt", "work_orders_2024.txt"],
+        "difficulty": "hard"
+      },
+      {
+        "id": "Q8",
+        "question": "Which equipment has OISD compliance requirements and what standards apply?",
+        "category": "compliance",
+        "expected_answer_keywords": ["OISD Standard 105", "OISD Standard 118", "work permit", "fire protection"],
+        "expected_sources": ["sop_unit3_startup.txt"],
+        "difficulty": "medium"
+      },
+      {
+        "id": "Q9",
+        "question": "What is the maintenance history and health status of heat exchanger HX-205?",
+        "category": "maintenance",
+        "expected_answer_keywords": ["gasket failure", "flange corrosion", "bolt relaxation", "thermal shock", "UT thickness", "8.2mm", "hydrocarbon leak", "emergency isolation"],
+        "expected_sources": ["work_orders_2024.txt", "incident_reports_2024.txt"],
+        "difficulty": "hard"
+      },
+      {
+        "id": "Q10",
+        "question": "List all personnel involved in maintenance and safety activities and their roles.",
+        "category": "general",
+        "expected_answer_keywords": ["Rajesh Kumar", "Technician", "R.S. Mehta", "Maintenance Manager", "K.L. Nair", "Shift Supervisor", "Vikram Singh", "Dr. P. Raghavan", "Safety Manager"],
+        "expected_sources": ["work_orders_2024.txt", "incident_reports_2024.txt", "inspection_reports_2024.txt"],
+        "difficulty": "medium"
+      }
+    ]
+  },
+
+  "knowledge_graph_benchmark": {
+    "description": "Expected relationships that should exist in the knowledge graph after ingestion",
+    "expected_relationships": [
+      {"subject": "PV-101", "predicate": "experienced_failure", "object": "Bearing Wear"},
+      {"subject": "PV-101", "predicate": "located_at", "object": "Unit-3"},
+      {"subject": "PV-101", "predicate": "maintained_by", "object": "Rajesh Kumar"},
+      {"subject": "HX-205", "predicate": "experienced_failure", "object": "Gasket failure"},
+      {"subject": "HX-205", "predicate": "located_at", "object": "Unit-5"},
+      {"subject": "BLR-401", "predicate": "governed_by", "object": "Indian Boiler Regulations, 1950"},
+      {"subject": "BLR-401", "predicate": "located_at", "object": "Boiler House"},
+      {"subject": "V-502", "predicate": "experienced_failure", "object": "Hydrogen blistering"},
+      {"subject": "INC-2024-011", "predicate": "caused_by", "object": "Thermocouple deterioration"},
+      {"subject": "T-301", "predicate": "governed_by", "object": "OISD Standard 105"},
+      {"subject": "PV-101", "predicate": "has_component", "object": "SKF 6310-2RS"},
+      {"subject": "SOP-OP-015", "predicate": "governed_by", "object": "OISD Standard 105"}
+    ],
+    "minimum_expected_nodes": 40,
+    "minimum_expected_edges": 25
+  },
+
+  "compliance_benchmark": {
+    "description": "Expected compliance assessments for known regulatory requirements",
+    "expected_findings": [
+      {
+        "regulation": "FACTORY_ACT_1948",
+        "section": "Section 7A",
+        "expected_status": "PARTIAL",
+        "reason": "Safety policy evidence exists (SOPs, incident reports) but no formal risk assessment document found"
+      },
+      {
+        "regulation": "FACTORY_ACT_1948",
+        "section": "Section 36",
+        "expected_status": "INSUFFICIENT DATA",
+        "reason": "No confined space entry permits or gas test records in the ingested documents"
+      },
+      {
+        "regulation": "FACTORY_ACT_1948",
+        "section": "Section 41B",
+        "expected_status": "PARTIAL",
+        "reason": "Emergency procedures (SOP-EM-012) exist but no mock drill records found"
+      }
+    ]
+  },
+
+  "time_benchmarks": {
+    "description": "Time-to-answer baselines for comparison",
+    "traditional_search_minutes": {
+      "simple_equipment_query": 15,
+      "cross_document_investigation": 45,
+      "compliance_gap_analysis": 120,
+      "rca_preparation": 240,
+      "full_maintenance_history": 30
+    }
+  }
+}

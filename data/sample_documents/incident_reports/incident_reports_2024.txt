@@ -1,0 +1,97 @@
+INCIDENT INVESTIGATION REPORT
+==============================
+Report No: INC-2024-011
+Incident Date: 22-Feb-2024
+Report Date: 01-Mar-2024
+Classification: NEAR MISS — HIGH POTENTIAL
+
+INCIDENT SUMMARY:
+On 22-Feb-2024 at approximately 14:35 hours, an unplanned emergency feed trip occurred on the Naphtha Hydrotreater (Unit-5) due to a spurious signal from the high-temperature trip system (TAHH-502). The trip caused rapid depressurization and thermal shock to heat exchanger HX-205 and reactor vessel R-501. The temperature at R-501 inlet dropped from 340°C to 195°C within 12 minutes. No injuries, no fire, no environmental release. However, subsequent inspection revealed hydrogen blistering acceleration on vessel V-502 and gasket damage on HX-205 (which later resulted in a leak on 07-Mar-2024 — see MWO-2024-0203).
+
+INCIDENT DETAILS:
+Time: 14:35 hrs
+Location: Unit-5 Control Room and Field
+Unit: Naphtha Hydrotreater
+Personnel Present: Panel Operator A. Verma, Field Operator S. Gupta, Shift Supervisor K.L. Nair
+
+SEQUENCE OF EVENTS:
+14:30 — Normal operations. Reactor inlet temp 340°C, pressure 68 bar.
+14:33 — Temperature transmitter TT-502A showed sudden spike to 395°C (actual temperature unchanged per redundant TT-502B reading of 340°C).
+14:35 — TAHH-502 trip activated on 2-out-of-3 voting (TT-502A high + TT-502C marginal reading of 349°C). Emergency shutdown sequence initiated automatically.
+14:36 — Feed pump P-501 tripped. Reactor depressuring valve PV-590 opened to flare.
+14:38 — Fired heater H-501 tripped. Fuel gas isolated.
+14:42 — Reactor inlet temperature dropping rapidly (295°C).
+14:47 — R-501 inlet temperature at 195°C. Rate of cooling exceeded design limit of 30°C/hour.
+15:00 — Unit stabilized in safe shutdown condition.
+15:15 — Shift Superintendent authorized investigation team formation.
+
+ROOT CAUSE ANALYSIS (5-Why Method):
+Why 1: Why did the unit trip? → TAHH-502 activated on 2-out-of-3 voting.
+Why 2: Why did TAHH-502 activate? → TT-502A gave false high reading; TT-502C was reading marginally high.
+Why 3: Why did TT-502A give false reading? → Thermocouple junction deterioration (found during subsequent inspection — high resistance connection at terminal block).
+Why 4: Why was the thermocouple in deteriorated condition? → Not included in recent preventive maintenance scope. Last calibration was 18 months ago (should be annual).
+Why 5: Why was it excluded from PM scope? → PM work list had not been updated after 2022 SIS review that reclassified TT-502A as SIL-2 critical instrument.
+
+CONTRIBUTING FACTORS:
+1. TT-502C was reading 9°C above actual (within calibration tolerance but contributed to 2oo3 voting trip)
+2. No alarm configured for deviation between redundant temperature transmitters
+3. Rate-of-cooling limit not implemented as an automatic control (manual monitoring only)
+
+RECOMMENDATIONS:
+| # | Action | Responsible | Target Date | Priority |
+|---|--------|-------------|-------------|----------|
+| 1 | Replace all three thermocouples (TT-502A/B/C) with new Type K assemblies | Instrument Dept | 15-Mar-2024 | CRITICAL |
+| 2 | Update PM work list to include all SIL-rated instruments per SIS review 2022 | Maintenance Planning | 31-Mar-2024 | HIGH |
+| 3 | Implement transmitter deviation alarm (>15°C between any two of three) in DCS | Control Systems | 30-Apr-2024 | HIGH |
+| 4 | Add automatic cooldown rate limiter in SIS for R-501 (max 30°C/hr) | Control Systems | 30-Jun-2024 | MEDIUM |
+| 5 | Review SIS trip logic for all hydrotreater vessels — ensure 2oo3 voting properly accounts for sensor drift | Safety Dept | 30-Apr-2024 | HIGH |
+| 6 | Conduct refresher training for operators on manual override during spurious trips | Training Dept | 15-Apr-2024 | MEDIUM |
+
+IMMEDIATE CORRECTIVE ACTIONS TAKEN:
+1. TT-502A replaced with new thermocouple on 23-Feb-2024
+2. All three transmitters recalibrated and verified
+3. Temporary operating instruction issued for manual temperature cross-checking every 2 hours
+4. Comprehensive inspection of HX-205 and V-502 ordered (revealed subsequent issues)
+
+LESSONS LEARNED:
+1. Spurious SIS trips can cause damage equal to the hazard they are designed to prevent — controlled shutdown logic must include rate limiters
+2. SIS critical instrument maintenance schedules must be automatically linked to SIL classification database
+3. Redundant transmitter deviation monitoring is essential for safety-critical measurements
+4. Post-trip inspection scope should include thermal shock assessment of pressure-containing equipment
+
+Investigation Team:
+- K.L. Nair (Shift Supervisor) — Team Lead
+- R.S. Mehta (Maintenance Manager)
+- Dr. P. Raghavan (Safety Manager)
+- A. Verma (Panel Operator — witness)
+- External: LRIS India — metallurgical assessment
+
+Approved By: D.P. Kulkarni (Plant Manager)
+
+
+---
+
+
+INCIDENT INVESTIGATION REPORT
+==============================
+Report No: INC-2023-042
+Incident Date: 15-Nov-2023
+Classification: FIRST AID INCIDENT
+
+INCIDENT SUMMARY:
+During routine maintenance on Cooling Water Pump CW-201B, technician Anil Sharma (MT-0078) sustained a minor chemical burn on left forearm due to contact with residual cooling water treatment chemical (sodium hypochlorite solution, ~5% concentration) while disconnecting a sampling valve. First aid administered on-site. No lost time.
+
+ROOT CAUSE:
+1. Sampling valve was not fully drained before disconnection
+2. Technician was not wearing chemical-resistant arm sleeves (PPE gap)
+3. Inadequate communication between operations and maintenance about residual chemicals in the system
+
+CORRECTIVE ACTIONS:
+1. Revised work permit process to include chemical residual hazard assessment
+2. Added chemical-resistant sleeves to mandatory PPE list for cooling water system maintenance
+3. Updated isolation procedure to include mandatory drain and flush step for chemical-containing lines
+4. Toolbox talk conducted for all maintenance teams on chemical hazard awareness
+
+Personnel Involved: Anil Sharma (MT-0078)
+Supervisor: Rajesh Kumar (MT-0034)
+Approved By: Dr. P. Raghavan (Safety Manager)

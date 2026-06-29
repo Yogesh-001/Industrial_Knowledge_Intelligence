@@ -1,0 +1,48 @@
+{
+  "regulation_id": "PESO",
+  "title": "Petroleum and Explosives Safety Organization — Regulations",
+  "jurisdiction": "India — Central",
+  "key_acts": ["Petroleum Act 1934", "Explosives Act 1884", "Gas Cylinders Rules 2016", "Static & Mobile Pressure Vessels Rules 2016"],
+  "requirements": [
+    {
+      "rule": "SMPV Rule 4",
+      "title": "Registration of Pressure Vessels",
+      "requirement": "All pressure vessels above specified thresholds must be registered with Chief Controller of Explosives",
+      "compliance_check": "PESO registration certificates, vessel register maintained",
+      "frequency": "At installation, renewal as specified",
+      "severity": "CRITICAL"
+    },
+    {
+      "rule": "SMPV Rule 7",
+      "title": "Competent Person Inspection",
+      "requirement": "Pressure vessels must be inspected by PESO-approved competent person at intervals not exceeding prescribed limits",
+      "compliance_check": "Competent person inspection certificates, inspection schedule tracking",
+      "frequency": "As per vessel class (typically 2-5 years)",
+      "severity": "CRITICAL"
+    },
+    {
+      "rule": "Petroleum Rules 2002, Rule 130",
+      "title": "License for Storage",
+      "requirement": "License required for storage of petroleum products above specified quantities",
+      "compliance_check": "Valid storage license, license conditions compliance, renewal tracking",
+      "frequency": "License renewal as per terms",
+      "severity": "CRITICAL"
+    },
+    {
+      "rule": "Gas Cylinder Rules 2016, Rule 17",
+      "title": "Periodic Testing",
+      "requirement": "Gas cylinders must undergo periodic hydrostatic testing by approved testing stations",
+      "compliance_check": "Cylinder testing certificates, condemned cylinder disposal records",
+      "frequency": "Every 2-5 years depending on cylinder type",
+      "severity": "HIGH"
+    },
+    {
+      "rule": "SMPV Rule 12",
+      "title": "Safety Fittings",
+      "requirement": "Every pressure vessel must be provided with safety valve, pressure gauge, and other fittings as prescribed",
+      "compliance_check": "Safety valve calibration certificates, pressure gauge calibration records",
+      "frequency": "Annual safety valve testing",
+      "severity": "CRITICAL"
+    }
+  ]
+}

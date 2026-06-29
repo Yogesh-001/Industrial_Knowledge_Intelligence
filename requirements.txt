@@ -1,0 +1,25 @@
+# Core LLM & AI
+huggingface-hub>=0.23.0
+openai>=1.30.0
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+
+# Document Processing
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+python-docx>=1.1.0
+pytesseract>=0.3.10
+
+# Knowledge Graph
+networkx>=3.3
+pyvis>=0.3.2
+
+# UI & Visualization
+gradio>=4.36.0
+plotly>=5.22.0
+
+# Utilities
+python-dotenv>=1.0.0
+pandas>=2.2.0
+tqdm>=4.66.0
+Pillow>=10.3.0

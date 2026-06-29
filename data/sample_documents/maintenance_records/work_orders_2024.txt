@@ -1,0 +1,177 @@
+MAINTENANCE WORK ORDER
+=======================
+Work Order #: MWO-2024-0147
+Date Issued: 15-Jan-2024
+Priority: HIGH
+Status: COMPLETED
+
+Equipment: Centrifugal Pump PV-101
+Equipment Tag: PV-101
+Location: Unit-3, Crude Distillation Area
+Equipment Type: Centrifugal Pump
+Manufacturer: Kirloskar Brothers Ltd
+Model: DB 80/26
+Serial Number: KBL-2019-44821
+Installation Date: 12-Mar-2019
+
+PROBLEM DESCRIPTION:
+Abnormal vibration detected during routine inspection on 14-Jan-2024. Vibration levels recorded at 12.4 mm/s (RMS), exceeding the alarm threshold of 7.1 mm/s per ISO 10816 standards. Bearing temperature was also elevated at 85°C against normal operating range of 55-65°C. Pump was delivering reduced flow rate of approximately 65% of rated capacity. Process operators reported intermittent cavitation noise during morning shift.
+
+ROOT CAUSE ANALYSIS:
+Investigation revealed that the drive-end bearing (SKF 6310-2RS) had experienced premature wear due to misalignment between pump and motor shafts. Angular misalignment measured at 0.15mm, exceeding the acceptable tolerance of 0.05mm. Contributing factors included:
+1. Foundation bolt loosening due to thermal cycling
+2. Inadequate coupling lubrication during last maintenance (MWO-2023-0891)
+3. Operating the pump beyond design point for extended periods during Unit-2 shutdown
+
+CORRECTIVE ACTIONS:
+1. Replaced drive-end bearing (SKF 6310-2RS) and non-drive-end bearing (SKF 6208-2RS)
+2. Performed laser shaft alignment — final alignment within 0.02mm tolerance
+3. Replaced flexible coupling element (Rexnord Omega E20)
+4. Re-torqued foundation bolts to manufacturer specifications (180 N-m)
+5. Replaced mechanical seal (John Crane Type 1648) — found minor scoring
+6. Cleaned suction strainer and removed debris
+7. Verified vibration levels post-repair: 2.1 mm/s (within acceptable limits)
+
+PARTS CONSUMED:
+- SKF 6310-2RS bearing x1 — ₹2,450
+- SKF 6208-2RS bearing x1 — ₹1,850
+- Rexnord Omega E20 coupling element x1 — ₹8,500
+- John Crane Type 1648 mechanical seal x1 — ₹45,000
+- Mobilgrease XHP 222 — 0.5 kg — ₹650
+Total Material Cost: ₹58,450
+
+LABOUR:
+Lead Technician: Rajesh Kumar (Employee ID: MT-0034)
+Support: Suresh Patel (MT-0056), Anil Sharma (MT-0078)
+Total Labour Hours: 14 hours
+Start: 15-Jan-2024, 08:00
+Completion: 15-Jan-2024, 22:00
+
+RECOMMENDATIONS:
+1. Implement quarterly vibration monitoring for PV-101 instead of semi-annual
+2. Add PV-101 to predictive maintenance program using online vibration sensors
+3. Review operating procedures during Unit-2 shutdown to prevent overloading PV-101
+4. Schedule alignment check for PV-102 (identical pump in parallel service)
+
+Approved By: R.S. Mehta (Maintenance Manager)
+Date Closed: 16-Jan-2024
+
+
+---
+
+
+MAINTENANCE WORK ORDER
+=======================
+Work Order #: MWO-2024-0203
+Date Issued: 08-Mar-2024
+Priority: CRITICAL — EMERGENCY
+Status: COMPLETED
+
+Equipment: Shell & Tube Heat Exchanger HX-205
+Equipment Tag: HX-205
+Location: Unit-5, Naphtha Hydrotreater
+Equipment Type: Shell & Tube Heat Exchanger
+Manufacturer: Godrej Process Equipment
+Model: BEM 600-12
+Serial Number: GPE-2017-11203
+Installation Date: 22-Aug-2017
+
+PROBLEM DESCRIPTION:
+Process team detected hydrocarbon leak from heat exchanger shell flange during night shift on 07-Mar-2024 at approximately 23:45 hrs. Emergency isolation performed immediately per SOP-EM-012. Gas detector readings showed 15% LEL at 2 meters from the leak point. Area was cordoned off and fire water monitors were activated as a precautionary measure. No injuries reported.
+
+ROOT CAUSE ANALYSIS:
+Flange gasket (spiral wound, SS316/graphite) failure at the shell-side inlet nozzle (N1). Investigation findings:
+1. Gasket was original installation (2017) — exceeded recommended service life of 5 years
+2. Bolt relaxation observed — 4 out of 16 bolts showed less than 60% of specified torque
+3. Flange face showed minor corrosion pitting from process-side naphtha service
+4. Contributing factor: thermal shock event recorded on 22-Feb-2024 when emergency feed trip caused rapid temperature drop from 285°C to 120°C in 8 minutes
+
+CORRECTIVE ACTIONS:
+1. Replaced spiral wound gasket at N1 nozzle (Flexitallic CGI, SS316/graphite, ASME B16.20)
+2. All 16 bolts re-torqued to 450 N-m using calibrated hydraulic torque wrench per ASME PCC-1
+3. Flange face re-machined to ASME B16.5 finish (125-250 AARH)
+4. NDT performed: Ultrasonic thickness testing on shell — minimum thickness 8.2mm (nominal 12.7mm, retirement 6.35mm)
+5. Hydrostatic test conducted at 42 bar (design pressure 28 bar, test factor 1.5x) — PASSED
+6. Leak test with nitrogen at operating pressure — PASSED
+
+PARTS CONSUMED:
+- Flexitallic CGI spiral wound gasket x1 — ₹12,500
+- A193 B7 bolts M24 x 16 — ₹8,800
+Total Material Cost: ₹21,300
+
+LABOUR:
+Lead Technician: Vikram Singh (Employee ID: MT-0012)
+Support: Mohammad Faiz (MT-0089), Deepak Rao (MT-0045)
+NDT Technician: External — Aker Solutions (PO-2024-0332)
+Total Labour Hours: 22 hours (internal) + 6 hours (external NDT)
+Start: 08-Mar-2024, 06:00
+Completion: 09-Mar-2024, 10:00
+
+RECOMMENDATIONS:
+1. CRITICAL: Implement gasket replacement program for all exchangers with gaskets older than 5 years
+2. Add HX-205 flanges to annual bolt-torque verification schedule
+3. Review emergency shutdown procedures to incorporate controlled cooldown rates
+4. Schedule UT thickness survey for all HX-200 series exchangers (due Q2-2024)
+5. Investigate online flange monitoring system (acoustic emission) for critical flanged joints
+
+Approved By: R.S. Mehta (Maintenance Manager)
+Date Closed: 10-Mar-2024
+
+
+---
+
+
+MAINTENANCE WORK ORDER
+=======================
+Work Order #: MWO-2024-0089
+Date Issued: 28-Feb-2024
+Priority: MEDIUM
+Status: COMPLETED
+
+Equipment: Instrument Air Compressor C-301A
+Equipment Tag: C-301A
+Location: Utility Area, Compressor House
+Equipment Type: Reciprocating Air Compressor
+Manufacturer: Ingersoll Rand India
+Model: ESH-150
+Serial Number: IR-2020-78432
+Installation Date: 05-Jun-2020
+
+PROBLEM DESCRIPTION:
+Routine preventive maintenance per schedule PM-COMP-Q1-2024. Last PM was performed on 30-Nov-2023 (MWO-2023-1102). Operating hours since last PM: 2,160 hours. Compressor running within normal parameters — discharge pressure 7.5 bar, discharge temperature 142°C, oil pressure 3.2 bar.
+
+PREVENTIVE MAINTENANCE PERFORMED:
+1. Replaced air intake filter elements (2 nos.) — visual inspection showed moderate dust loading
+2. Changed compressor lubricating oil (Castrol Aircol PD 68) — 18 liters drained, oil sample sent to lab
+3. Replaced oil filter element
+4. Inspected and cleaned inter-stage cooler tubes — light scaling observed, cleaned with chemical wash
+5. Checked and adjusted suction and discharge valve clearances — within tolerance
+6. Inspected piston rings — Stage 1 rings at 75% life, Stage 2 rings at 60% life
+7. Tested safety relief valve SV-301A — lifted at 8.8 bar (set pressure 8.5 bar ±3%) — ACCEPTABLE
+8. Calibrated pressure transmitter PT-301 — found reading 0.15 bar high, recalibrated
+9. Inspected drive belts — no cracking, tension adequate
+10. Checked foundation bolts — all tight
+
+OIL ANALYSIS RESULTS (Lab Report #OA-2024-0156):
+- Viscosity at 40°C: 66.2 cSt (within range 61.2-74.8)
+- Total Acid Number: 0.8 mg KOH/g (limit: 2.0)
+- Water content: 85 ppm (limit: 500)
+- Iron particles: 22 ppm (limit: 50)
+- Silicon: 8 ppm (limit: 15)
+Assessment: OIL CONDITION SATISFACTORY — no abnormal wear detected
+
+PARTS CONSUMED:
+- Air intake filter element x2 — ₹3,200
+- Oil filter element x1 — ₹1,800
+- Castrol Aircol PD 68, 20L drum x1 — ₹7,500
+Total Material Cost: ₹12,500
+
+LABOUR:
+Lead Technician: Suresh Patel (Employee ID: MT-0056)
+Support: Priya Deshmukh (MT-0091)
+Total Labour Hours: 8 hours
+
+NEXT SCHEDULED PM: 31-May-2024 (or at 4,320 operating hours, whichever comes first)
+
+Approved By: K.L. Nair (Shift Supervisor)
+Date Closed: 28-Feb-2024

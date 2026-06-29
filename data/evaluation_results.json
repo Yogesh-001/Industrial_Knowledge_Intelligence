@@ -1,0 +1,898 @@
+{
+  "evaluation_timestamp": "2026-06-29T13:33:28.621207",
+  "total_evaluation_time_seconds": 969.5,
+  "ingestion_time_seconds": 646.43,
+  "documents_evaluated": 5,
+  "scores": {
+    "entity_extraction_f1": 22.2,
+    "rag_keyword_coverage": 3.8,
+    "rag_source_accuracy": 93.3,
+    "knowledge_graph_completeness": 83.3,
+    "time_speedup_factor": 2368.4,
+    "composite_score": 47.3
+  },
+  "details": {
+    "entity_extraction": {
+      "per_document": {
+        "work_orders_2024.txt": {
+          "per_type": {
+            "Equipment": {
+              "precision": 0.1667,
+              "recall": 0.25,
+              "f1": 0.2,
+              "expected_count": 4,
+              "predicted_count": 6,
+              "expected": [
+                "C-301A",
+                "HX-205",
+                "PV-101",
+                "PV-102"
+              ],
+              "predicted": [
+                "E20",
+                "KBL-2019",
+                "KBL-2019-44821",
+                "MWO-2023",
+                "MWO-2024",
+                "PV-101"
+              ]
+            },
+            "Component": {
+              "precision": 0.3636,
+              "recall": 1.0,
+              "f1": 0.5333,
+              "expected_count": 4,
+              "predicted_count": 11,
+              "expected": [
+                "John Crane Type 1648",
+                "Rexnord Omega E20",
+                "SKF 6208-2RS",
+                "SKF 6310-2RS"
+              ],
+              "predicted": [
+                "John Crane Type 1648 mechanical seal",
+                "Rexnord Omega E20 coupling element",
+                "SKF 6208-2RS bearing",
+                "SKF 6310-2RS",
+                "SKF 6310-2RS bearing",
+                "drive-end bearing",
+                "flexible coupling element",
+                "foundation bolts",
+                "mechanical seal",
+                "non-drive-end bearing",
+                "suction strainer"
+              ]
+            },
+            "FailureMode": {
+              "precision": 0.3333,
+              "recall": 0.1667,
+              "f1": 0.2222,
+              "expected_count": 6,
+              "predicted_count": 3,
+              "expected": [
+                "Abnormal vibration",
+                "Bearing wear",
+                "Bolt relaxation",
+                "Flange corrosion",
+                "Gasket failure",
+                "Misalignment"
+              ],
+              "predicted": [
+                "Foundation bolt loosening",
+                "Misalignment",
+                "cavitation noise"
+              ]
+            },
+            "MaintenanceAction": {
+              "precision": 0.6667,
+              "recall": 0.5,
+              "f1": 0.5714,
+              "expected_count": 4,
+              "predicted_count": 3,
+              "expected": [
+                "MWO-2023-0891",
+                "MWO-2024-0089",
+                "MWO-2024-0147",
+                "MWO-2024-0203"
+              ],
+              "predicted": [
+                "MWO-2023-0891",
+                "MWO-2024-0147",
+                "laser shaft alignment"
+              ]
+            },
+            "Personnel": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "expected_count": 7,
+              "predicted_count": 1,
+              "expected": [
+                "Anil Sharma",
+                "Deepak Rao",
+                "Mohammad Faiz",
+                "Priya Deshmukh",
+                "Rajesh Kumar",
+                "Suresh Patel",
+                "Vikram Singh"
+              ],
+              "predicted": [
+                "morning shift"
+              ]
+            },
+            "Location": {
+              "precision": 0.5,
+              "recall": 0.1667,
+              "f1": 0.25,
+              "expected_count": 6,
+              "predicted_count": 2,
+              "expected": [
+                "Compressor House",
+                "Crude Distillation Area",
+                "Naphtha Hydrotreater",
+                "Unit-3",
+                "Unit-5",
+                "Utility Area"
+              ],
+              "predicted": [
+                "Unit-2",
+                "Unit-3, Crude Distillation Area"
+              ]
+            },
+            "Regulation": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "expected_count": 4,
+              "predicted_count": 1,
+              "expected": [
+                "ASME B16.20",
+                "ASME B16.5",
+                "ASME PCC-1",
+                "ISO 10816"
+              ],
+              "predicted": [
+                "ISO 10816"
+              ]
+            },
+            "ProcessParameter": {
+              "precision": 0.25,
+              "recall": 0.2857,
+              "f1": 0.2667,
+              "expected_count": 7,
+              "predicted_count": 8,
+              "expected": [
+                "12.4 mm/s",
+                "120\u00c2\u00b0C",
+                "142\u00c2\u00b0C",
+                "285\u00c2\u00b0C",
+                "7.1 mm/s",
+                "7.5 bar",
+                "85\u00c2\u00b0C"
+              ],
+              "predicted": [
+                "0.05mm",
+                "0.15mm",
+                "12.4 mm/s (RMS)",
+                "55-65\u00b0C",
+                "65% of rated capacity",
+                "7.1 mm/s",
+                "85\u00b0C",
+                "vibration levels"
+              ]
+            },
+            "Material": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "expected_count": 4,
+              "predicted_count": 1,
+              "expected": [
+                "Castrol Aircol PD 68",
+                "Mobilgrease XHP 222",
+                "SA-387 Gr 22",
+                "SS316"
+              ],
+              "predicted": [
+                "Mobilgrease XHP 222"
+              ]
+            },
+            "Procedure": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "expected_count": 1,
+              "predicted_count": 0,
+              "expected": [
+                "SOP-EM-012"
+              ],
+              "predicted": []
+            }
+          },
+          "avg_precision": 0.428,
+          "avg_recall": 0.2869,
+          "avg_f1": 0.2844,
+          "extraction_time_seconds": 99.29,
+          "total_entities_extracted": 39,
+          "total_relationships_extracted": 39
+        },
+        "incident_reports_2024.txt": {
+          "per_type": {
+            "Equipment": {
+              "precision": 0.4615,
+              "recall": 0.8571,
+              "f1": 0.6,
+              "expected_count": 7,
+              "predicted_count": 13,
+              "expected": [
+                "CW-201B",
+                "H-501",
+                "HX-205",
+                "P-501",
+                "PV-590",
+                "R-501",
+                "V-502"
+              ],
+              "predicted": [
+                "H-501",
+                "HX-205",
+                "INC-2024",
+                "MWO-2024",
+                "Naphtha Hydrotreater",
+                "P-501",
+                "PV-590",
+                "R-501",
+                "TAHH-502",
+                "TT-502A",
+                "TT-502B",
+                "TT-502C",
+                "V-502"
+              ]
+            },
+            "Incident": {
+              "precision": 0.1667,
+              "recall": 0.5,
+              "f1": 0.25,
+              "expected_count": 2,
+              "predicted_count": 6,
+              "expected": [
+                "INC-2023-042",
+                "INC-2024-011"
+              ],
+              "predicted": [
+                "07-Mar-2024",
+                "22-Feb-2024",
+                "Emergency shutdown sequence",
+                "INC-2024-011",
+                "Unit stabilized in safe shutdown condition",
+                "Unit trip"
+              ]
+            },
+            "Personnel": {
+              "precision": 0.75,
+              "recall": 0.375,
+              "f1": 0.5,
+              "expected_count": 8,
+              "predicted_count": 4,
+              "expected": [
+                "A. Verma",
+                "Anil Sharma",
+                "D.P. Kulkarni",
+                "Dr. P. Raghavan",
+                "K.L. Nair",
+                "R.S. Mehta",
+                "Rajesh Kumar",
+                "S. Gupta"
+              ],
+              "predicted": [
+                "A. Verma",
+                "K.L. Nair",
+                "S. Gupta",
+                "Shift Superintendent"
+              ]
+            },
+            "Location": {
+              "precision": 0.3333,
+              "recall": 0.5,
+              "f1": 0.4,
+              "expected_count": 2,
+              "predicted_count": 3,
+              "expected": [
+                "Naphtha Hydrotreater",
+                "Unit-5"
+              ],
+              "predicted": [
+                "Unit-3",
+                "Unit-5",
+                "Unit-5 Control Room and Field"
+              ]
+            },
+            "FailureMode": {
+              "precision": 0.25,
+              "recall": 0.4,
+              "f1": 0.3077,
+              "expected_count": 5,
+              "predicted_count": 8,
+              "expected": [
+                "Chemical burn",
+                "Hydrogen blistering",
+                "Spurious trip",
+                "Thermal shock",
+                "Thermocouple deterioration"
+              ],
+              "predicted": [
+                "False high reading",
+                "High resistance connection",
+                "Marginally high reading",
+                "Thermocouple junction deterioration",
+                "hydrogen blistering",
+                "leak",
+                "rapid depressurization",
+                "thermal shock"
+              ]
+            },
+            "ProcessParameter": {
+              "precision": 0.0769,
+              "recall": 0.2,
+              "f1": 0.1111,
+              "expected_count": 5,
+              "predicted_count": 13,
+              "expected": [
+                "195\u00c2\u00b0C",
+                "30\u00c2\u00b0C/hour",
+                "340\u00c2\u00b0C",
+                "395\u00c2\u00b0C",
+                "68 bar"
+              ],
+              "predicted": [
+                "12 minutes",
+                "195\u00b0C",
+                "340\u00b0C",
+                "R-501 inlet temperature at 195\u00b0C",
+                "Rate of cooling exceeded design limit of 30\u00b0C/hour",
+                "Reactor inlet temp 340\u00b0C",
+                "Reactor inlet temperature dropping rapidly (295\u00b0C)",
+                "Redundant TT-502B reading of 340\u00b0C",
+                "Resistance",
+                "TT-502C reading of 349\u00b0C",
+                "Temperature",
+                "Temperature spike to 395\u00b0C",
+                "pressure 68 bar"
+              ]
+            },
+            "Procedure": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "expected_count": 1,
+              "predicted_count": 1,
+              "expected": [
+                "SOP-EM-012"
+              ],
+              "predicted": [
+                "SIS review"
+              ]
+            }
+          },
+          "avg_precision": 0.2912,
+          "avg_recall": 0.4046,
+          "avg_f1": 0.3098,
+          "extraction_time_seconds": 137.27,
+          "total_entities_extracted": 56,
+          "total_relationships_extracted": 60
+        },
+        "inspection_reports_2024.txt": {
+          "per_type": {
+            "Equipment": {
+              "precision": 0.3333,
+              "recall": 0.2857,
+              "f1": 0.3077,
+              "expected_count": 7,
+              "predicted_count": 6,
+              "expected": [
+                "BLR-401",
+                "PG-401",
+                "SV-401A",
+                "SV-401B",
+                "SV-502A",
+                "SV-502B",
+                "V-502"
+              ],
+              "predicted": [
+                "B/2016",
+                "BIR-2023",
+                "BIR-2024",
+                "BLR-401",
+                "PG-401",
+                "TM-2016"
+              ]
+            },
+            "Location": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "expected_count": 4,
+              "predicted_count": 0,
+              "expected": [
+                "Boiler House",
+                "Naphtha Hydrotreater",
+                "Unit-5",
+                "Utility Area"
+              ],
+              "predicted": []
+            },
+            "Regulation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "expected_count": 5,
+              "predicted_count": 0,
+              "expected": [
+                "API 945",
+                "API-510",
+                "API-570",
+                "ASME Sec VIII Div 1",
+                "Indian Boiler Regulations, 1950"
+              ],
+              "predicted": []
+            },
+            "Personnel": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "expected_count": 4,
+              "predicted_count": 0,
+              "expected": [
+                "Dr. A.K. Banerjee",
+                "K.L. Nair",
+                "R.S. Mehta",
+                "V.K. Sharma"
+              ],
+              "predicted": []
+            },
+            "Material": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "expected_count": 1,
+              "predicted_count": 0,
+              "expected": [
+                "SA-387 Grade 22 Class 2"
+              ],
+              "predicted": []
+            },
+            "Inspection": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "expected_count": 6,
+              "predicted_count": 0,
+              "expected": [
+                "Hardness testing",
+                "Magnetic particle inspection",
+                "PMI",
+                "Phased Array UT",
+                "TOFD",
+                "Ultrasonic thickness testing"
+              ],
+              "predicted": []
+            },
+            "ProcessParameter": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "expected_count": 6,
+              "predicted_count": 0,
+              "expected": [
+                "14.0 kg/cm\u00c2\u00b2",
+                "17.5 kg/cm\u00c2\u00b2",
+                "210\u00c2\u00b0C",
+                "450\u00c2\u00b0C",
+                "68 kg/cm\u00c2\u00b2",
+                "85 kg/cm\u00c2\u00b2"
+              ],
+              "predicted": []
+            }
+          },
+          "avg_precision": 0.0476,
+          "avg_recall": 0.0408,
+          "avg_f1": 0.044,
+          "extraction_time_seconds": 1.44,
+          "total_entities_extracted": 6,
+          "total_relationships_extracted": 0
+        },
+        "sop_unit3_startup.txt": {
+          "per_type": {
+            "Equipment": {
+              "precision": 0.5385,
+              "recall": 1.0,
+              "f1": 0.7,
+              "expected_count": 7,
+              "predicted_count": 13,
+              "expected": [
+                "H-301",
+                "HX-301A",
+                "HX-301B",
+                "PV-101",
+                "PV-102",
+                "PV-103",
+                "T-301"
+              ],
+              "predicted": [
+                "FALL-101",
+                "H-301",
+                "HX-301",
+                "HX-301A",
+                "HX-301B",
+                "LAHH-301",
+                "OP-015",
+                "PV-101",
+                "PV-102",
+                "PV-103",
+                "T-301",
+                "TAHH-301",
+                "flare pilot"
+              ]
+            },
+            "Procedure": {
+              "precision": 0.3333,
+              "recall": 0.3333,
+              "f1": 0.3333,
+              "expected_count": 3,
+              "predicted_count": 3,
+              "expected": [
+                "SOP-EM-012",
+                "SOP-INV-001",
+                "SOP-OP-015"
+              ],
+              "predicted": [
+                "BL-U3-2024",
+                "SOP-OP-015",
+                "STARTUP SEQUENCE"
+              ]
+            },
+            "Location": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "expected_count": 1,
+              "predicted_count": 2,
+              "expected": [
+                "Unit-3"
+              ],
+              "predicted": [
+                "Crude Distillation Area",
+                "Utility Area"
+              ]
+            },
+            "Regulation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "expected_count": 2,
+              "predicted_count": 0,
+              "expected": [
+                "OISD Standard 105",
+                "OISD Standard 118"
+              ],
+              "predicted": []
+            },
+            "Personnel": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "expected_count": 3,
+              "predicted_count": 2,
+              "expected": [
+                "D.P. Kulkarni",
+                "R.S. Mehta",
+                "S.K. Reddy"
+              ],
+              "predicted": [
+                "Emergency response team",
+                "Shift Superintendent"
+              ]
+            },
+            "ProcessParameter": {
+              "precision": 0.4286,
+              "recall": 0.5,
+              "f1": 0.4615,
+              "expected_count": 6,
+              "predicted_count": 7,
+              "expected": [
+                "10.5 bar",
+                "120 m\u00c2\u00b3/hr",
+                "25\u00c2\u00b0C per hour",
+                "3.5 bar",
+                "365\u00c2\u00b0C",
+                "6.5 bar"
+              ],
+              "predicted": [
+                "10.5 bar",
+                "120 m\u00b3/hr",
+                "3.5 bar",
+                "6.5 bar",
+                "60 m\u00b3/hr",
+                "Bearing Temperature",
+                "Vibration"
+              ]
+            }
+          },
+          "avg_precision": 0.2167,
+          "avg_recall": 0.3055,
+          "avg_f1": 0.2491,
+          "extraction_time_seconds": 60.93,
+          "total_entities_extracted": 28,
+          "total_relationships_extracted": 21
+        }
+      },
+      "macro_precision": 0.2459,
+      "macro_recall": 0.2595,
+      "macro_f1": 0.2218
+    },
+    "rag_quality": {
+      "per_question": [
+        {
+          "id": "Q1",
+          "question": "What failures has Pump PV-101 experienced and what corrective actions were taken?",
+          "category": "maintenance",
+          "difficulty": "easy",
+          "keyword_coverage": 0.375,
+          "source_attribution": 1.0,
+          "confidence": 0.61,
+          "response_time_seconds": 16.34,
+          "answer_length": 2050,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q2",
+          "question": "What caused the emergency trip on Unit-5 and what was the root cause?",
+          "category": "safety",
+          "difficulty": "medium",
+          "keyword_coverage": 0.0,
+          "source_attribution": 1.0,
+          "confidence": 0.0,
+          "response_time_seconds": 2.15,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q3",
+          "question": "What is the current condition of pressure vessel V-502 and its remaining life?",
+          "category": "inspection",
+          "difficulty": "medium",
+          "keyword_coverage": 0.0,
+          "source_attribution": 1.0,
+          "confidence": 0.0,
+          "response_time_seconds": 0.53,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q4",
+          "question": "What are the safety precautions and emergency shutdown triggers for CDU startup?",
+          "category": "operations",
+          "difficulty": "easy",
+          "keyword_coverage": 0.0,
+          "source_attribution": 1.0,
+          "confidence": 0.0,
+          "response_time_seconds": 0.52,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q5",
+          "question": "Which equipment needs gasket replacement and why?",
+          "category": "maintenance",
+          "difficulty": "medium",
+          "keyword_coverage": 0.0,
+          "source_attribution": 1.0,
+          "confidence": 0.0,
+          "response_time_seconds": 0.53,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q6",
+          "question": "What are the inspection findings for Boiler BLR-401 and what improvements are needed?",
+          "category": "inspection",
+          "difficulty": "medium",
+          "keyword_coverage": 0.0,
+          "source_attribution": 1.0,
+          "confidence": 0.0,
+          "response_time_seconds": 0.53,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q7",
+          "question": "What connection exists between incident INC-2024-011 and work order MWO-2024-0203?",
+          "category": "cross_document",
+          "difficulty": "hard",
+          "keyword_coverage": 0.0,
+          "source_attribution": 1.0,
+          "confidence": 0.0,
+          "response_time_seconds": 0.54,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q8",
+          "question": "Which equipment has OISD compliance requirements and what standards apply?",
+          "category": "compliance",
+          "difficulty": "medium",
+          "keyword_coverage": 0.0,
+          "source_attribution": 1.0,
+          "confidence": 0.0,
+          "response_time_seconds": 0.54,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q9",
+          "question": "What is the maintenance history and health status of heat exchanger HX-205?",
+          "category": "maintenance",
+          "difficulty": "hard",
+          "keyword_coverage": 0.0,
+          "source_attribution": 1.0,
+          "confidence": 0.0,
+          "response_time_seconds": 0.52,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        },
+        {
+          "id": "Q10",
+          "question": "List all personnel involved in maintenance and safety activities and their roles.",
+          "category": "general",
+          "difficulty": "medium",
+          "keyword_coverage": 0.0,
+          "source_attribution": 0.3333,
+          "confidence": 0.0,
+          "response_time_seconds": 0.56,
+          "answer_length": 496,
+          "sources_cited": 5,
+          "passed": false
+        }
+      ],
+      "avg_keyword_coverage": 0.0375,
+      "avg_source_accuracy": 0.9333,
+      "pass_rate": 0.0,
+      "avg_response_time_seconds": 2.28,
+      "speedup_vs_traditional": 2368.4,
+      "traditional_avg_minutes": 90.0
+    },
+    "knowledge_graph": {
+      "total_nodes": 216,
+      "total_edges": 215,
+      "node_coverage": 1.0,
+      "edge_coverage": 1.0,
+      "entity_pair_coverage": 0.6667,
+      "relationship_results": [
+        {
+          "subject": "PV-101",
+          "predicate": "experienced_failure",
+          "object": "Bearing Wear",
+          "subject_found": true,
+          "object_found": true,
+          "edge_found": true
+        },
+        {
+          "subject": "PV-101",
+          "predicate": "located_at",
+          "object": "Unit-3",
+          "subject_found": true,
+          "object_found": true,
+          "edge_found": true
+        },
+        {
+          "subject": "PV-101",
+          "predicate": "maintained_by",
+          "object": "Rajesh Kumar",
+          "subject_found": true,
+          "object_found": false,
+          "edge_found": false
+        },
+        {
+          "subject": "HX-205",
+          "predicate": "experienced_failure",
+          "object": "Gasket failure",
+          "subject_found": true,
+          "object_found": true,
+          "edge_found": true
+        },
+        {
+          "subject": "HX-205",
+          "predicate": "located_at",
+          "object": "Unit-5",
+          "subject_found": true,
+          "object_found": true,
+          "edge_found": true
+        },
+        {
+          "subject": "BLR-401",
+          "predicate": "governed_by",
+          "object": "Indian Boiler Regulations, 1950",
+          "subject_found": true,
+          "object_found": true,
+          "edge_found": true
+        },
+        {
+          "subject": "BLR-401",
+          "predicate": "located_at",
+          "object": "Boiler House",
+          "subject_found": true,
+          "object_found": true,
+          "edge_found": true
+        },
+        {
+          "subject": "V-502",
+          "predicate": "experienced_failure",
+          "object": "Hydrogen blistering",
+          "subject_found": true,
+          "object_found": true,
+          "edge_found": true
+        },
+        {
+          "subject": "INC-2024-011",
+          "predicate": "caused_by",
+          "object": "Thermocouple deterioration",
+          "subject_found": true,
+          "object_found": false,
+          "edge_found": false
+        },
+        {
+          "subject": "T-301",
+          "predicate": "governed_by",
+          "object": "OISD Standard 105",
+          "subject_found": true,
+          "object_found": false,
+          "edge_found": false
+        },
+        {
+          "subject": "PV-101",
+          "predicate": "has_component",
+          "object": "SKF 6310-2RS",
+          "subject_found": true,
+          "object_found": true,
+          "edge_found": false
+        },
+        {
+          "subject": "SOP-OP-015",
+          "predicate": "governed_by",
+          "object": "OISD Standard 105",
+          "subject_found": true,
+          "object_found": false,
+          "edge_found": false
+        }
+      ],
+      "connected_components": 29,
+      "graph_density": 0.004629629629629629,
+      "entity_type_distribution": {
+        "Equipment": 43,
+        "Manufacturer": 1,
+        "Model": 4,
+        "Component": 35,
+        "ProcessParameter": 26,
+        "Personnel": 10,
+        "Location": 9,
+        "FailureMode": 21,
+        "MaintenanceAction": 22,
+        "Material": 2,
+        "Procedure": 6,
+        "Inspection": 15,
+        "Unknown": 14,
+        "Incident": 5,
+        "Regulation": 3
+      }
+    }
+  }
+}
