@@ -23,6 +23,27 @@ AI-powered platform that ingests heterogeneous industrial documents — maintena
 
 ---
 
+## 📸 Screenshots
+
+### Document Ingestion
+Upload and process industrial documents with automatic entity extraction and knowledge graph building.
+
+![Document Ingestion — Sample data loaded with entity extraction results](screenshots/document_ingestion.png)
+
+### Expert Copilot (RAG Chat)
+Ask questions about your industrial documents and get cited, structured answers powered by RAG.
+
+![Expert Copilot — RAG-powered Q&A with source citations](screenshots/rag_copilot_query.png)
+
+![Expert Copilot — Confidence scores, source attribution, and follow-up suggestions](screenshots/rag_copilot_sources.png)
+
+### Knowledge Graph Explorer
+Interactive visualization of extracted entities and relationships across all ingested documents.
+
+![Knowledge Graph — Interactive PyVis visualization with entity statistics](screenshots/knowledge_graph.png)
+
+---
+
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -220,6 +241,12 @@ Industrial_Knowledge_Intelligence/
 └── utils/
     ├── helpers.py             # Text processing, JSON parsing utilities
     └── logger.py              # Logging configuration
+
+screenshots/                   # UI screenshots for documentation
+    ├── document_ingestion.png
+    ├── knowledge_graph.png
+    ├── rag_copilot_query.png
+    └── rag_copilot_sources.png
 ```
 
 ---

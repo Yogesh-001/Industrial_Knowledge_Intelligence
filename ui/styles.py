@@ -223,18 +223,78 @@ body {
     border: 1px solid rgba(59, 130, 246, 0.1) !important;
 }
 
-.message.user {
+/* Gradio 4.x/5.x chatbot message bubbles */
+.message.user,
+.user.message,
+[data-testid="user"] {
     background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(59, 130, 246, 0.08)) !important;
     border-left: 3px solid #3b82f6 !important;
     border-radius: 12px !important;
     color: #e2e8f0 !important;
 }
 
-.message.bot {
+.message.bot,
+.bot.message,
+[data-testid="bot"] {
     background: rgba(15, 23, 42, 0.6) !important;
     border-left: 3px solid #10b981 !important;
     border-radius: 12px !important;
     color: #e2e8f0 !important;
+}
+
+/* Ensure ALL chatbot text is readable against dark backgrounds */
+.chatbot .message-wrap,
+.chatbot .messages,
+.chatbot .message,
+.chatbot .message p,
+.chatbot .message span,
+.chatbot .message li,
+.chatbot .message td,
+.chatbot .message th,
+.chatbot .message-bubble-border,
+.chatbot .bot,
+.chatbot .user,
+.chatbot [class*="message"],
+.chatbot [class*="bubble"] {
+    color: #e2e8f0 !important;
+}
+
+.chatbot .bot p,
+.chatbot .bot span,
+.chatbot .bot li,
+.chatbot .user p,
+.chatbot .user span,
+.chatbot .user li,
+.chatbot [data-testid="bot"] p,
+.chatbot [data-testid="bot"] span,
+.chatbot [data-testid="user"] p,
+.chatbot [data-testid="user"] span {
+    color: #e2e8f0 !important;
+}
+
+/* Chat message markdown content */
+.chatbot h1, .chatbot h2, .chatbot h3, .chatbot h4 {
+    color: #f1f5f9 !important;
+}
+
+.chatbot strong, .chatbot b {
+    color: #f1f5f9 !important;
+}
+
+.chatbot code {
+    background: rgba(59, 130, 246, 0.15) !important;
+    color: #93c5fd !important;
+    padding: 0.15rem 0.4rem !important;
+    border-radius: 4px !important;
+    font-family: 'JetBrains Mono', monospace !important;
+}
+
+.chatbot a {
+    color: #60a5fa !important;
+}
+
+.chatbot hr {
+    border-color: rgba(59, 130, 246, 0.2) !important;
 }
 
 /* ─── Markdown Content ─── */
@@ -257,6 +317,53 @@ body {
     border-radius: 4px !important;
     font-family: 'JetBrains Mono', monospace !important;
     font-size: 0.85em !important;
+}
+
+.prose a {
+    color: #60a5fa !important;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.prose hr {
+    border-color: rgba(59, 130, 246, 0.2) !important;
+    margin: 1rem 0 !important;
+}
+
+.prose li {
+    color: #cbd5e1 !important;
+}
+
+/* ─── Markdown Tables (rendered from | ... | syntax) ─── */
+.prose table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    margin: 0.75rem 0 !important;
+}
+
+.prose th {
+    background: rgba(30, 41, 59, 0.8) !important;
+    color: #93c5fd !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 0.05em !important;
+    padding: 0.6rem 0.75rem !important;
+    border-bottom: 1px solid rgba(59, 130, 246, 0.2) !important;
+    text-align: left !important;
+}
+
+.prose td {
+    background: rgba(15, 23, 42, 0.5) !important;
+    color: #cbd5e1 !important;
+    padding: 0.5rem 0.75rem !important;
+    border-bottom: 1px solid rgba(59, 130, 246, 0.08) !important;
+}
+
+.prose tr:hover td {
+    background: rgba(59, 130, 246, 0.06) !important;
 }
 
 /* ─── File Upload ─── */
@@ -381,6 +488,10 @@ def get_theme():
     ).set(
         body_background_fill="#060d1f",
         body_background_fill_dark="#060d1f",
+        body_text_color="#e2e8f0",
+        body_text_color_dark="#e2e8f0",
+        body_text_color_subdued="#94a3b8",
+        body_text_color_subdued_dark="#94a3b8",
         block_background_fill="rgba(15, 23, 42, 0.7)",
         block_background_fill_dark="rgba(15, 23, 42, 0.7)",
         block_border_color="rgba(59, 130, 246, 0.15)",

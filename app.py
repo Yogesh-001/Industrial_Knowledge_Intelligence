@@ -142,11 +142,13 @@ def get_entity_distribution():
         xaxis=dict(
             tickangle=-45,
             gridcolor='rgba(59, 130, 246, 0.1)',
-            tickfont=dict(size=10),
+            tickfont=dict(size=10, color='#94a3b8'),
         ),
         yaxis=dict(
             gridcolor='rgba(59, 130, 246, 0.1)',
             title='Count',
+            titlefont=dict(color='#94a3b8'),
+            tickfont=dict(color='#94a3b8'),
         ),
         margin=dict(l=40, r=20, t=30, b=80),
         height=350,
@@ -464,7 +466,7 @@ def get_maintenance_priorities():
 # Tab 5: Knowledge Graph
 # ──────────────────────────────────────────────────────────────────────
 def get_graph_visualization():
-    """Generate and return knowledge graph HTML."""
+    """Generate and return knowledge graph HTML embedded in an iframe."""
     if knowledge_graph.graph.number_of_nodes() == 0:
         return "<div style='text-align:center;color:#94a3b8;padding:3rem;'>No knowledge graph data. Please ingest documents first.</div>"
     
@@ -475,7 +477,21 @@ def get_graph_visualization():
         with open(output_path, 'r', encoding='utf-8') as f:
             html_content = f.read()
         
-        return html_content
+        # Gradio's gr.HTML sanitizes raw HTML and strips <script> tags,
+        # which breaks the PyVis interactive graph (vis.js).  Embedding
+        # the full page inside an <iframe srcdoc="..."> lets the JS run
+        # in a sandboxed context that Gradio does not sanitize.
+        import html as html_mod
+        escaped = html_mod.escape(html_content)
+        iframe_html = (
+            f'<iframe srcdoc="{escaped}" '
+            f'width="100%" height="720px" '
+            f'style="border:none; border-radius:12px;" '
+            f'sandbox="allow-scripts allow-same-origin">'
+            f'</iframe>'
+        )
+        
+        return iframe_html
         
     except Exception as e:
         return f"<div style='color:#ef4444;padding:1rem;'>Error generating graph: {str(e)}</div>"
@@ -603,9 +619,9 @@ def create_app():
     theme = get_theme()
     
     with gr.Blocks(
-        css=PREMIUM_CSS,
-        theme=theme,
         title="Industrial Knowledge Intelligence",
+        theme=theme,
+        css=PREMIUM_CSS,
     ) as app:
         
         # ─── Header ───
@@ -713,9 +729,6 @@ def create_app():
                         container=False,
                         scale=7,
                     ),
-                    retry_btn="🔄 Retry",
-                    undo_btn="↩️ Undo",
-                    clear_btn="🗑️ Clear",
                     examples=[
                         "What failures has Pump PV-101 experienced and what actions were taken?",
                         "What is the maintenance history of heat exchanger HX-205?",
@@ -906,7 +919,7 @@ def create_app():
                     fig.update_layout(
                         polar=dict(
                             radialaxis=dict(visible=True, range=[0, 100],
-                                           gridcolor='rgba(59,130,246,0.1)',
+                                           gridcolor='rgba(59,130,246,0.2)',
                                            tickfont=dict(size=10, color='#94a3b8')),
                             angularaxis=dict(gridcolor='rgba(59,130,246,0.15)',
                                             tickfont=dict(size=11, color='#e2e8f0')),
@@ -993,5 +1006,5 @@ if __name__ == "__main__":
         server_name="0.0.0.0",
         server_port=settings.server_port,
         share=False,
-        show_api=False,
+        allowed_paths=[str(GRAPH_DB_DIR)],
     )
